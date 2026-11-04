@@ -62,7 +62,7 @@ wakatime-hub/
 
 1. Create a GitHub Gist for each year (https://gist.github.com/)
 2. Create a GitHub token with the `gist` scope (https://github.com/settings/tokens/new)
-3. Register WakaTime and copy your API Key (https://wakatime.com/settings/account)
+3. Create a personal OAuth token (https://wakatime.com/oauth)
 
 **Setup:**
 
@@ -73,7 +73,7 @@ wakatime-hub/
 | Secret | Required | Description |
 |--------|----------|-------------|
 | `GH_TOKEN` | ✅ | GitHub token with `gist` scope |
-| `WAKATIME_API_KEY` | ✅ | Your WakaTime API Key |
+| `WAKATIME_OAUTH_TOKEN` | ✅ | Your WakaTime personal OAuth token |
 | `GIST_IDS` | ✅ | JSON map of year → Gist ID, e.g. `{"2026":"abc123","2025":"def456"}` |
 | `SCU_KEY` | No | ServerChan key for WeChat push (https://sct.ftqq.com/) |
 
@@ -134,7 +134,7 @@ VITE_GIST_IDS='{"2026":"your-gist-id"}' npm run dev
 | Name | Required | Description |
 |------|----------|-------------|
 | `GH_TOKEN` | ✅ | GitHub token with `gist` scope |
-| `WAKATIME_API_KEY` | ✅ | WakaTime API Key |
+| `WAKATIME_OAUTH_TOKEN` | ✅ | WakaTime personal OAuth token |
 | `GIST_IDS` | ✅ | JSON: `{"2026":"gist_id",...}` — year → Gist ID mapping |
 | `SCU_KEY` | No | ServerChan key for WeChat push |
 

@@ -62,7 +62,7 @@ wakatime-hub/
 
 1. 创建一个公开 GitHub Gist（https://gist.github.com/）
 2. 创建一个带 `gist` 权限的 GitHub Token（https://github.com/settings/tokens/new）
-3. 注册 WakaTime 并复制 API Key（https://wakatime.com/settings/account）
+3. 创建 WakaTime 个人 OAuth Token（https://wakatime.com/oauth）
 
 **配置步骤：**
 
@@ -73,7 +73,7 @@ wakatime-hub/
 | Secret | 必填 | 说明 |
 |--------|------|------|
 | `GH_TOKEN` | ✅ | 带 `gist` 权限的 GitHub Token |
-| `WAKATIME_API_KEY` | ✅ | WakaTime API Key |
+| `WAKATIME_OAUTH_TOKEN` | ✅ | WakaTime 个人 OAuth Token |
 | `GIST_IDS` | ✅ | Gist ID，多个用 `;` 分隔，第一个为写入目标 |
 | `GIST_ID_YYYY` | 否 | 按年份的 Gist（如 `GIST_ID_2026`），优先于 `GIST_IDS` |
 | `SCU_KEY` | 否 | Server酱 SendKey，用于微信推送（https://sct.ftqq.com/） |
@@ -137,7 +137,7 @@ VITE_GIST_IDS="你的gist-id" npm run dev
 | 名称 | 必填 | 说明 |
 |------|------|------|
 | `GH_TOKEN` | ✅ | GitHub Token，需要 `gist` 权限 |
-| `WAKATIME_API_KEY` | ✅ | WakaTime API Key |
+| `WAKATIME_OAUTH_TOKEN` | ✅ | WakaTime 个人 OAuth Token |
 | `GIST_IDS` | ✅ | Gist ID 列表，`;` 分隔，第一个为写入目标 |
 | `GIST_ID_YYYY` | 否 | 按年份的 Gist ID，优先级高于 `GIST_IDS` |
 | `SCU_KEY` | 否 | Server酱 SendKey，用于微信推送 |

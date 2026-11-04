@@ -13,7 +13,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 ## sync/ 技术栈
 
 - 运行时：Node.js 20（GitHub Action）
-- 核心依赖：wakatime-client、@octokit/rest、axios、dayjs
+- 核心依赖：@octokit/rest、axios、dayjs
 - 构建工具：@vercel/ncc（打包为单文件 `dist/index.js`）
 
 ## dashboard/ 技术栈
@@ -98,7 +98,7 @@ wakatime-hub/
 | Secret | 说明 |
 |--------|------|
 | `GH_TOKEN` | GitHub Token（需要 gist scope） |
-| `WAKATIME_API_KEY` | WakaTime API Key |
+| `WAKATIME_OAUTH_TOKEN` | WakaTime 个人 OAuth Token |
 | `GIST_IDS` | JSON 格式：`{"2026":"gist_id",...}`，年份 → Gist ID 映射 |
 | `SCU_KEY` | Server酱 SendKey（可选） |
 

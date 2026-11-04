@@ -26,7 +26,7 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GH_TOKEN }}
           GIST_IDS: ${{ secrets.GIST_IDS }}
-          WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
+          WAKATIME_OAUTH_TOKEN: ${{ secrets.WAKATIME_OAUTH_TOKEN }}
           SCU_KEY: ${{ secrets.SCU_KEY }}
           SYNC_DATE: ${{ github.event.inputs.date }}
           SYNC_START: ${{ github.event.inputs.start_date }}

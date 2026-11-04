@@ -13,7 +13,7 @@ This file provides guidance to Codex (Codex.ai/code) when working with code in t
 ## sync/ 技术栈
 
 - 运行时：Node.js 20（GitHub Action）
-- 核心依赖：wakatime-client、@octokit/rest、axios、dayjs
+- 核心依赖：@octokit/rest、axios、dayjs
 - 构建工具：@vercel/ncc（打包为单文件 `dist/index.js`）
 
 ## dashboard/ 技术栈
@@ -98,7 +98,7 @@ wakatime-hub/
 | Secret | 说明 |
 |--------|------|
 | `GH_TOKEN` | GitHub Token（需要 gist scope） |
-| `WAKATIME_API_KEY` | WakaTime API Key |
+| `WAKATIME_OAUTH_TOKEN` | WakaTime 个人 OAuth Token |
 | `GIST_IDS` | 多个 Gist ID，分号/逗号分隔，第一个为写入目标 |
 | `GIST_ID_YYYY` | 按年份的 Gist ID（如 `GIST_ID_2026`），优先于 `GIST_IDS` |
 | `GIST_ID` | 旧版单 Gist ID（向下兼容） |

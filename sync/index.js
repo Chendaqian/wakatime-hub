@@ -1,12 +1,11 @@
 require('dotenv').config({ path: require('path').join(__dirname, '.env') })
 const { Octokit } = require('@octokit/rest')
 const Axios = require('axios')
-const { WakaTimeClient, RANGE } = require('wakatime-client')
 const dayjs = require('dayjs')
 const utc = require('dayjs/plugin/utc')
 dayjs.extend(utc)
 
-const { WAKATIME_API_KEY, GH_TOKEN, SCU_KEY } = process.env
+const { WAKATIME_OAUTH_TOKEN, GH_TOKEN, SCU_KEY } = process.env
 
 /**
  * 根据日期查找对应年份的 Gist ID
@@ -27,7 +26,6 @@ const BASE_URL = 'https://wakatime.com/api/v1'
 const summariesApi = `${BASE_URL}/users/current/summaries`
 const scuPushApi = `https://sctapi.ftqq.com`
 
-const wakatime = new WakaTimeClient(WAKATIME_API_KEY)
 const octokit = new Octokit({
   auth: `token ${GH_TOKEN}`,
   userAgent: 'wakatime-hub/1.0',
@@ -60,7 +58,7 @@ function getMessageTitle(date, summary) {
 
 function getMySummary(date) {
   return Axios.get(summariesApi, {
-    params: { start: date, end: date, api_key: WAKATIME_API_KEY }
+    params: { start: date, end: date, api_key: WAKATIME_OAUTH_TOKEN }
   }).then(response => response.data)
 }
 
